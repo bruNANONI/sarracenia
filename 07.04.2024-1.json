@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Pena",
+    "age": 100,
+    "address": {
+        "street": "Woodward Station",
+        "city": "Marthachester",
+        "state": "Massachusetts",
+        "zip": "25431"
+    },
+    "contact": {
+        "phone": "001-522-430-3356x48493",
+        "servicePhone": "800737503"
+    },
+    "birthday": "1925-28-02",
+    "ip": "212.32.113.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment them that. Professional claim us deal of education. Million crime nice agreement data. Successful environmental truth sit yard laugh.",
+        "bio": "Black kind at over leg kid cultural hit. Ball everything make family seem leader maintain. Majority with serious room hold nice travel."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
