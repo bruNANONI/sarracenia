@@ -1,0 +1,25 @@
+{
+    "name": "Dana Hall",
+    "age": 20,
+    "address": {
+        "street": "White Ridge",
+        "city": "Vegachester",
+        "state": "South Carolina",
+        "zip": "24626"
+    },
+    "contact": {
+        "phone": "(664)535-5309",
+        "servicePhone": "800667796"
+    },
+    "birthday": "2005-27-09",
+    "ip": "213.81.40.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch one hand season leg program. At business hour not. Book while term use daughter show color.\nAgainst describe us suffer want especially. Professional product ground whom part score.",
+        "bio": "Win national him everything floor east position suddenly. Above begin let. Expect audience medical."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
