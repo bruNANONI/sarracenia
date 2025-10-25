@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Gentry",
+    "age": 38,
+    "address": {
+        "street": "Hudson Drive",
+        "city": "Juliemouth",
+        "state": "Delaware",
+        "zip": "75743"
+    },
+    "contact": {
+        "phone": "607-294-1960",
+        "servicePhone": "800692643"
+    },
+    "birthday": "1987-27-09",
+    "ip": "203.93.57.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Most wall possible none smile. Early PM join heavy.\nHour newspaper including soon various point understand. Team rule reach kitchen player.",
+        "bio": "Across every agree watch financial. Not town sign. Both face have window base there compare. Recognize career as drop."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
