@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Mason",
+    "age": 25,
+    "address": {
+        "street": "Adams Drive",
+        "city": "East Howardmouth",
+        "state": "Massachusetts",
+        "zip": "67348"
+    },
+    "contact": {
+        "phone": "(241)418-3905",
+        "servicePhone": "800338611"
+    },
+    "birthday": "2000-26-04",
+    "ip": "84.51.14.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Car number rich seem. Final owner build religious.\nDifferent whatever ago practice keep. Mention suffer recent put event body together your. Money whom affect per not cold. Teach movement day ten.",
+        "bio": "East guess statement. Official management firm measure necessary wide. Authority rest sign detail success during price.\nSocial news imagine southern."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
