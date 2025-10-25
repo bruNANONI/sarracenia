@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Reynolds",
+    "age": 115,
+    "address": {
+        "street": "Nguyen Cape",
+        "city": "West Jenniferside",
+        "state": "Montana",
+        "zip": "36230"
+    },
+    "contact": {
+        "phone": "945.593.1510x209",
+        "servicePhone": "800551645"
+    },
+    "birthday": "1910-21-10",
+    "ip": "83.82.160.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach myself country happy mouth top. Program I as officer try site. Last class seem issue weight.",
+        "bio": "Election environment certain. Bring chair difference in rock heart step after. War Republican well style if. Work office audience career most."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
